@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping App</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+}
+
+/* Header */
+header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:10px;
+    font-size:18px;
+}
+
+nav a:hover{
+    color:yellow;
+}
+
+/* Sections */
+section{
+    padding:50px 20px;
+    text-align:center;
+}
+
+#home{
+    background:lightblue;
+}
+
+button{
+    padding:10px 20px;
+    background:#333;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#555;
+}
+
+/* Services */
+.services-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.box{
+    background:#f4f4f4;
+    padding:20px;
+    width:200px;
+    border-radius:8px;
+}
+
+/* Contact */
+form input, form textarea{
+    width:80%;
+    padding:10px;
+    margin:10px 0;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SHOPPING APP</h1>
+<nav>
+<a href="home.html">Home</a>
+<a href="about us.html">About us</a>
+<a href="services.html">Services</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<!-- HOME -->
+<section id="home">
+<h2>Welcome to Shopping App</h2>
+<p>This is the best shopping app in the world.
+    it has best qualities in products.
+</p>
+<button>Learn More</button>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p>We create simple and beautiful shopping experiences for users.
+    use the products and say everything in comment box.
+</p>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="services-box">
+<div class="box">
+<h3>Online Shopping</h3>
+<p>Buy products easily online.
+    we are also provides free delivery.
+</p>
+</div>
+
+<div class="box">
+<h3>Fast Delivery</h3>
+<p>Quick and safe delivery.</p>
+</div>
+
+<div class="box">
+<h3>Customer Support</h3>
+<p>24/7 support service.</p>
+</div>
+</div>
+
+</section>
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+
+<form>
+<input type="text" placeholder="Your Name">
+<br>
+<input type="email" placeholder="Your Email">
+<br>
+<textarea rows="4" placeholder="Your Message"></textarea>
+<br>
+<button type="submit">Send</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Shopping App | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
